@@ -1,252 +1,256 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Blake Stewart — Cloud FinOps Engineer specializing in cloud cost optimization, tagging governance, and spend automation across AWS and Azure." />
-  <meta name="theme-color" content="#ffffff" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css" />
-  <title>Blake Stewart · Cloud FinOps Engineer</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Blake Stewart is an enterprise cloud engineer specializing in infrastructure automation, cloud governance, and FinOps across AWS and Microsoft Azure.">
+  <meta name="theme-color" content="#080F13">
+  <title>Blake Stewart | Enterprise Cloud Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&amp;family=Inter:wght@400;500;600&amp;family=Manrope:wght@500;600;700;800&amp;display=swap">
+  <link rel="icon" type="image/svg+xml" href="assets/images/mark.svg">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/projects.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
 
-  <!-- ── Navbar ───────────────────────────────────────────── -->
-  <header class="navbar" id="navbar">
-    <div class="navbar-inner">
-      <a href="#hero" class="navbar-brand">Blake Stewart</a>
-      <ul class="navbar-links">
-        <li><a href="#what-i-do">What I Do</a></li>
-        <li><a href="#case-study">Case Study</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-      <button class="navbar-hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
-        <span class="hamburger-line"></span>
-        <span class="hamburger-line"></span>
-        <span class="hamburger-line"></span>
-      </button>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#hero">
+        <img src="assets/images/mark.svg" alt="" width="32" height="32">
+        Blake Stewart
+      </a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#hero">Overview</a></li>
+          <li><a href="#expertise">Expertise</a></li>
+          <li><a href="#case-study">Selected Work</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="button button--quiet header-resume" href="assets/resume/resume.pdf" download="Blake-Stewart-Resume.pdf">
+        Résumé
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-download"></use></svg>
+      </a>
     </div>
-    <nav class="navbar-mobile" id="mobile-menu">
-      <a href="#what-i-do">What I Do</a>
-      <a href="#case-study">Case Study</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-    </nav>
   </header>
 
-  <main>
-
-    <!-- ── Hero ─────────────────────────────────────────────── -->
-    <section id="hero" class="hero-section">
-      <div class="container">
-        <p class="hero-eyebrow">Cloud FinOps Engineer</p>
-        <h1 class="hero-name">Blake Stewart</h1>
-        <p class="hero-headline">
-          Reduced unallocated cloud spend by 94%&nbsp;<span class="hero-stat">($91k → $5.2k)</span> in 3 months.
-        </p>
-        <p class="hero-sub">
-          I work at the intersection of cloud engineering, financial governance, and automation —
-          turning raw cloud spend data into clear cost accountability and measurable savings.
-        </p>
-        <div class="hero-actions">
-          <a href="#case-study" class="btn btn-primary">See the Case Study</a>
-          <a href="#contact" class="btn btn-outline">Get in Touch</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ── What I Do ─────────────────────────────────────────── -->
-    <section id="what-i-do" class="section">
-      <div class="container">
-        <h2 class="section-title">What I Do</h2>
-        <div class="cards-grid">
-          <div class="card">
-            <h3 class="card-title">Cloud Cost Optimization</h3>
-            <p class="card-body">Identify and eliminate wasteful spend across AWS and Azure — right-sizing, reserved capacity planning, and idle resource cleanup.</p>
-          </div>
-          <div class="card">
-            <h3 class="card-title">Cost Allocation &amp; Tagging Strategy</h3>
-            <p class="card-body">Design and enforce tagging governance frameworks that give every dollar a business owner and a cost center.</p>
-          </div>
-          <div class="card">
-            <h3 class="card-title">Governance &amp; Spend Controls</h3>
-            <p class="card-body">Implement budget policies, approval workflows, and guardrails that prevent runaway spend before it hits the invoice.</p>
-          </div>
-          <div class="card">
-            <h3 class="card-title">Reporting &amp; Anomaly Detection</h3>
-            <p class="card-body">Build automated dashboards and alerting pipelines that surface cost anomalies and chargeback/showback reports to stakeholders.</p>
-          </div>
-          <div class="card">
-            <h3 class="card-title">Cloud Operations (AWS &amp; Azure)</h3>
-            <p class="card-body">Day-to-day cloud engineering support — infrastructure automation with Terraform, pipeline management, and incident response.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ── Case Study ────────────────────────────────────────── -->
-    <section id="case-study" class="section section-alt">
-      <div class="container">
-        <p class="section-eyebrow">Featured Case Study</p>
-        <h2 class="section-title">Reducing Unallocated Cloud Spend by 94%</h2>
-        <p class="section-lead">Bank of Oklahoma Financial (BOKF) · Cloud FinOps Engineer · Oct 2023 – Present</p>
-        <div class="case-blocks">
-          <div class="case-block">
-            <h3 class="case-label">Problem</h3>
-            <div class="case-content">
-              Unallocated cloud spend had grown to ~$91,000 in December — representing costs with no business owner,
-              no cost center, and no visibility. Leadership had limited ability to hold teams accountable or forecast accurately.
-            </div>
-          </div>
-          <div class="case-block">
-            <h3 class="case-label">Approach</h3>
-            <div class="case-content">
-              <ul class="case-list">
-                <li>Deployed and configured <strong>Apptio Cloudability</strong> as the primary FinOps platform.</li>
-                <li>Designed and enforced a company-wide <strong>tagging and cost allocation governance</strong> framework.</li>
-                <li>Worked cross-functionally with application and infrastructure teams to close tagging gaps.</li>
-                <li>Automated reporting and alerting workflows to surface anomalies and untagged resource spikes in near real-time.</li>
-              </ul>
-            </div>
-          </div>
-          <div class="case-block">
-            <h3 class="case-label">Result</h3>
-            <div class="case-content">
-              Unallocated cloud spend dropped from <strong>~$91,000 in December</strong> to <strong>~$5,200 in March</strong> —
-              a <strong>94% reduction in 3 months</strong>. Every dollar now has a business owner, enabling accurate chargeback,
-              forecasting, and ongoing spend accountability.
-            </div>
-          </div>
-          <div class="case-block">
-            <h3 class="case-label">Tools Used</h3>
-            <div class="case-content">
-              <div class="tools-grid">
-                <span class="tool-tag">Apptio Cloudability</span>
-                <span class="tool-tag">Microsoft Azure</span>
-                <span class="tool-tag">AWS</span>
-                <span class="tool-tag">Tagging Governance Controls</span>
-                <span class="tool-tag">Reporting Automation</span>
-                <span class="tool-tag">Budget Alerting</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ── Skills ────────────────────────────────────────────── -->
-    <section id="skills" class="section">
-      <div class="container">
-        <h2 class="section-title">Skills</h2>
-        <div class="skills-grid">
-          <div>
-            <h3 class="skill-category-title">Cloud Platforms</h3>
-            <ul class="skill-list">
-              <li class="skill-item">AWS</li>
-              <li class="skill-item">Microsoft Azure</li>
-            </ul>
-          </div>
-          <div>
-            <h3 class="skill-category-title">FinOps &amp; Cost Management</h3>
-            <ul class="skill-list">
-              <li class="skill-item">Apptio Cloudability</li>
-              <li class="skill-item">Tagging Strategy &amp; Governance</li>
-              <li class="skill-item">Chargeback / Showback</li>
-              <li class="skill-item">Budgeting &amp; Forecasting Controls</li>
-              <li class="skill-item">Anomaly Detection</li>
-              <li class="skill-item">Cost Allocation Frameworks</li>
-            </ul>
-          </div>
-          <div>
-            <h3 class="skill-category-title">Infrastructure &amp; Automation</h3>
-            <ul class="skill-list">
-              <li class="skill-item">Terraform</li>
-              <li class="skill-item">Terraform Cloud</li>
-              <li class="skill-item">Python</li>
-              <li class="skill-item">PowerShell</li>
-              <li class="skill-item">Bash</li>
-            </ul>
-          </div>
-          <div>
-            <h3 class="skill-category-title">DevOps &amp; Tooling</h3>
-            <ul class="skill-list">
-              <li class="skill-item">Azure DevOps</li>
-              <li class="skill-item">GitHub</li>
-              <li class="skill-item">GitLab</li>
-              <li class="skill-item">Bitbucket</li>
-              <li class="skill-item">CircleCI</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ── Contact ───────────────────────────────────────────── -->
-    <section id="contact" class="section section-alt">
-      <div class="container">
-        <h2 class="section-title">Get in Touch</h2>
-        <p class="section-lead">Open to FinOps, Cloud Financial Operations, and Cloud Engineering roles. Feel free to reach out directly.</p>
-        <div class="contact-links">
-          <a href="mailto:lee.stewart909@gmail.com" class="contact-link">
-            <span class="contact-icon">✉</span>
-            lee.stewart909@gmail.com
+  <main id="main-content" tabindex="-1">
+    <section class="container hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow hero-kicker">Enterprise Cloud Engineering</p>
+        <h1 id="hero-title">Blake Stewart</h1>
+        <p class="hero-statement">Engineering infrastructure.<br> <span>Enabling accountability.</span></p>
+        <p class="hero-description">Cloud engineer specializing in enterprise infrastructure, automation, cloud governance, and financial operations across AWS and Microsoft Azure.</p>
+        <div class="actions">
+          <a class="button button--primary" href="#case-study">
+            Selected work
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-right"></use></svg>
           </a>
-          <a href="https://linkedin.com/in/blake-l-stewart" target="_blank" rel="noopener noreferrer" class="contact-link">
-            <span class="contact-icon">in</span>
-            linkedin.com/in/blake-l-stewart
-          </a>
-          <a href="https://github.com/Acochisse" target="_blank" rel="noopener noreferrer" class="contact-link">
-            <span class="contact-icon">gh</span>
-            github.com/Acochisse
-          </a>
-          <a href="assets/resume/resume.pdf" target="_blank" rel="noopener noreferrer" class="contact-link">
-            <span class="contact-icon">↓</span>
-            Download Resume (PDF)
+          <a class="button button--quiet" href="assets/resume/resume.pdf" download="Blake-Stewart-Resume.pdf">
+            Download résumé
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-download"></use></svg>
           </a>
         </div>
-        <p class="footer-note">Tulsa, OK · Available for remote roles</p>
+      </div>
+      <img class="hero-art" src="assets/images/lighthouse.svg" alt="" width="560" height="420">
+    </section>
+
+    <section class="impact" aria-labelledby="impact-title">
+      <div class="container impact-inner">
+        <h2 class="eyebrow" id="impact-title">Professional impact</h2>
+        <ul class="impact-list" role="list">
+          <li>
+            <strong class="impact-value impact-value--finops">94%</strong>
+            <span>Reduction in unallocated cloud spend</span>
+          </li>
+          <li>
+            <strong class="impact-value">3+ years</strong>
+            <span>Enterprise cloud engineering experience</span>
+          </li>
+          <li>
+            <strong class="impact-value impact-value--certification">FinOps</strong>
+            <span>Certified Practitioner</span>
+          </li>
+        </ul>
       </div>
     </section>
 
+    <section class="section container expertise" id="expertise" aria-labelledby="expertise-title">
+      <div class="section-heading" id="what-i-do">
+        <p class="eyebrow">Expertise</p>
+        <h2 id="expertise-title">Engineering disciplines</h2>
+      </div>
+      <ul class="discipline-grid" role="list" id="skills">
+        <li class="discipline">
+          <svg class="discipline-icon" aria-hidden="true" focusable="false"><use href="#icon-network"></use></svg>
+          <div>
+            <h3>Cloud Infrastructure</h3>
+            <p>Design and support AWS and Microsoft Azure environments, with a focus on networking, IAM, VPCs, and AWS Transit Gateways.</p>
+          </div>
+        </li>
+        <li class="discipline">
+          <svg class="discipline-icon" aria-hidden="true" focusable="false"><use href="#icon-pipeline"></use></svg>
+          <div>
+            <h3>Infrastructure Automation</h3>
+            <p>Build repeatable infrastructure workflows with Terraform and Terraform Cloud, and deliver changes through GitLab CI/CD and Azure DevOps.</p>
+          </div>
+        </li>
+        <li class="discipline discipline--finops">
+          <svg class="discipline-icon" aria-hidden="true" focusable="false"><use href="#icon-bars"></use></svg>
+          <div>
+            <h3>FinOps</h3>
+            <p>Use Cloudability to allocate cloud costs, support chargeback, and give teams visibility into the spend they own.</p>
+          </div>
+        </li>
+        <li class="discipline">
+          <svg class="discipline-icon" aria-hidden="true" focusable="false"><use href="#icon-shield"></use></svg>
+          <div>
+            <h3>Cloud Governance</h3>
+            <p>Establish tagging standards and support identity, access management, and enterprise controls across cloud environments.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section case-study" id="case-study" aria-labelledby="case-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow eyebrow--sage">Selected work · FinOps case study</p>
+          <h2 id="case-title">Making Cloud Spend Accountable</h2>
+        </div>
+        <div class="case-layout">
+          <div class="case-details">
+            <div>
+              <h3>Problem</h3>
+              <p>About $91,000 in cloud spend lacked a business owner or cost center, limiting what teams could account for and forecast.</p>
+            </div>
+            <div>
+              <h3>Approach</h3>
+              <p>Established tagging and cost allocation standards, worked with application and infrastructure teams to close tagging gaps, and used automated reporting to surface unallocated spend.</p>
+            </div>
+            <div>
+              <h3>Outcome</h3>
+              <p>Unallocated spend fell to about $5,200 over three months. Clearer cost ownership supported chargeback and forecasting.</p>
+            </div>
+          </div>
+
+          <!-- Review employer-specific figures, timeline, and implementation details before publication. -->
+          <figure class="chart">
+            <figcaption>
+              <h3>Unallocated cloud spend</h3>
+              <p>Approximate amounts over three months</p>
+            </figcaption>
+            <ul class="chart-series" role="list">
+              <li>
+                <div class="chart-label"><span>Baseline</span><strong>$91,000</strong></div>
+                <div class="chart-track" aria-hidden="true"><span class="chart-bar"></span></div>
+              </li>
+              <li>
+                <div class="chart-label"><span>After three months</span><strong>$5,200</strong></div>
+                <div class="chart-track" aria-hidden="true"><span class="chart-bar chart-bar--result" style="--share: 5.7143%"></span></div>
+              </li>
+            </ul>
+            <p class="chart-note">The 94% measures the reduction in spend without an assigned owner or cost center.</p>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container projects" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading projects-heading">
+        <div>
+          <p class="eyebrow">Projects</p>
+          <h2 id="projects-title">Independent engineering</h2>
+        </div>
+        <div class="project-controls" role="group" aria-label="Project navigation" hidden>
+          <button type="button" aria-label="Previous projects" aria-controls="project-track" data-direction="-1">
+            <svg class="icon icon--reverse" aria-hidden="true" focusable="false"><use href="#icon-right"></use></svg>
+          </button>
+          <button type="button" aria-label="Next projects" aria-controls="project-track" data-direction="1">
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-right"></use></svg>
+          </button>
+        </div>
+      </div>
+      <div class="project-track" id="project-track">
+        <ul class="project-list" role="list">
+          <li class="project">
+            <p class="project-category">Self-hosted infrastructure</p>
+            <h3>Haven Systems</h3>
+            <p>Self-hosted infrastructure for modular services, local AI workloads, and automation.</p>
+            <span class="project-status">Active development</span>
+          </li>
+          <li class="project">
+            <p class="project-category">Linux workstation engineering</p>
+            <h3>Strayfield</h3>
+            <p>A Linux workstation environment that brings desktop integration, developer tooling, and interface design together.</p>
+            <span class="project-status">Active development</span>
+          </li>
+          <li class="project">
+            <p class="project-category">PowerShell automation</p>
+            <h3>Windows Audio Processor Switcher</h3>
+            <p>A PowerShell utility for switching Windows audio processors and automating device configuration and service management.</p>
+            <a class="text-link" href="https://github.com/Acochisse/Windows-Audio-Processor-Switcher">
+              View audio switcher repository
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-out"></use></svg>
+            </a>
+          </li>
+          <li class="project">
+            <p class="project-category">Web development</p>
+            <h3>Personal Portfolio</h3>
+            <p>A responsive portfolio built with semantic HTML, accessible interactions, and a design system shared with my GitHub profile.</p>
+            <a class="text-link" href="https://github.com/Acochisse/Personal_Website">
+              View portfolio repository
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-out"></use></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about-layout">
+        <img class="portrait" src="assets/images/Profile.jpeg" alt="Blake Stewart" width="427" height="427" loading="lazy" decoding="async">
+        <div>
+          <div class="section-heading">
+            <p class="eyebrow">About</p>
+            <h2 id="about-title">From the shop floor to the cloud</h2>
+          </div>
+          <p>I began in precision manufacturing, moved into software development, and now work in enterprise cloud engineering. My work across AWS and Azure focuses on automating infrastructure, setting practical governance standards, and helping teams understand the cloud costs they own.</p>
+          <p>Outside of work, I’m drawn to aviation, live music, vinyl, and science fiction. I also run self-hosted services and build tools for my own workstation.</p>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <script>
-    // Navbar scroll shadow
-    var navbar = document.getElementById('navbar');
-    window.addEventListener('scroll', function () {
-      if (window.scrollY > 20) {
-        navbar.classList.add('scrolled');
-      } else {
-        navbar.classList.remove('scrolled');
-      }
-    });
+  <footer class="section contact" id="contact" aria-labelledby="contact-title">
+    <div class="container contact-layout">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2 id="contact-title">Get in touch</h2>
+        <p>Tulsa, Oklahoma · Available for remote roles</p>
+      </div>
+      <ul class="contact-links" role="list">
+        <li><a href="mailto:lee.stewart909@gmail.com">lee.stewart909@gmail.com <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-right"></use></svg></a></li>
+        <li><a href="https://github.com/Acochisse">GitHub <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-out"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/in/blake-l-stewart/">LinkedIn <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-out"></use></svg></a></li>
+        <li><a href="assets/resume/resume.pdf" download="Blake-Stewart-Resume.pdf">Download résumé (PDF) <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-download"></use></svg></a></li>
+      </ul>
+    </div>
+  </footer>
 
-    // Mobile menu toggle
-    var hamburger = document.getElementById('hamburger');
-    var mobileMenu = document.getElementById('mobile-menu');
-    hamburger.addEventListener('click', function () {
-      var isOpen = mobileMenu.classList.toggle('open');
-      hamburger.setAttribute('aria-expanded', isOpen);
-    });
-
-    // Close mobile menu and smooth-scroll on link click
-    document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
-      anchor.addEventListener('click', function (e) {
-        var href = anchor.getAttribute('href');
-        var target = document.querySelector(href);
-        if (target) {
-          e.preventDefault();
-          mobileMenu.classList.remove('open');
-          hamburger.setAttribute('aria-expanded', 'false');
-          target.scrollIntoView({ behavior: 'smooth' });
-        }
-      });
-    });
-  </script>
-
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="icon-definitions" aria-hidden="true" focusable="false">
+    <symbol id="icon-right" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="icon-out" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></symbol>
+    <symbol id="icon-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M5 17v3h14v-3"/></symbol>
+    <symbol id="icon-network" viewBox="0 0 24 24"><path d="M9 3h6v6H9zM3 15h6v6H3zM15 15h6v6h-6zM12 9v3m-6 3v-3h12v3"/></symbol>
+    <symbol id="icon-pipeline" viewBox="0 0 24 24"><path d="M3 4h7v6H3zM14 14h7v6h-7zM10 7h5a2 2 0 0 1 2 2v5M14 17H9a2 2 0 0 1-2-2v-5"/></symbol>
+    <symbol id="icon-bars" viewBox="0 0 24 24"><path d="M4 5v15h16M8 15h5M8 11h8M8 7h11"/></symbol>
+    <symbol id="icon-shield" viewBox="0 0 24 24"><path d="m12 3 7 3v5c0 4.2-2.8 7.3-7 10-4.2-2.7-7-5.8-7-10V6l7-3Z"/><path d="m9 12 2 2 4-4"/></symbol>
+  </svg>
 </body>
 </html>
