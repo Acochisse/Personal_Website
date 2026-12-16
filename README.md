@@ -24,7 +24,7 @@ Open `http://localhost:8000/`. To reproduce the Pages path, serve the parent dir
 ## Publication review
 
 - Review the existing case-study figures (approximately $91,000 to $5,200, or 94% over three months) and the tagging, reporting, and cost allocation details for employer approval before publication. The case study uses a general description of the approach and omits the employer name. The figures describe improved cost allocation.
-- The [LinkedIn link](https://www.linkedin.com/in/blake-l-stewart/) matches the current website and [GitHub profile](https://github.com/Acochisse/acochisse). LinkedIn blocked automated checks of both profile URLs. The bundled PDF uses `/in/leestewart909/` and the title “Full Stack Software Developer.” The existing file still downloads and should be reviewed for a current version.
+- The [LinkedIn link](https://www.linkedin.com/in/blake-l-stewart/) matches the current website and [GitHub profile](https://github.com/Acochisse/acochisse). The current résumé uses the same profile URL. LinkedIn blocked automated verification.
 - The public [audio switcher repository](https://github.com/Acochisse/Windows-Audio-Processor-Switcher) and [portfolio repository](https://github.com/Acochisse/Personal_Website) returned HTTP 200. The public GitHub account listings and profile supplied no verified public repository links for Haven Systems or Strayfield.
 
 ## Verification
